@@ -1,0 +1,8 @@
+﻿services:
+  mongo:
+    image: mongo:8.0
+    command: ["mongod", "--replSet", "rs0", "--bind_ip_all", "--port", "27028"]
+    ports: ["127.0.0.1:27028:27028"]
+    volumes: ["data:/data/db"]
+volumes:
+  data:

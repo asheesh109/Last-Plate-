@@ -1,0 +1,13 @@
+﻿# Code0 review log
+
+The VS Code CLI previously installed frigga.code0 2.3.9. Installation is not a completed development activity. No Code0 prompts, answers, endorsements, fixes or test outcomes are attributed to the extension. The following reviews require the user's participation inside VS Code with their own account. Confirm project sharing settings first. Do not send environment files or private data.
+
+| Status  | Question for Code0                                                                                                                                        | Independent check                                                                                             |
+| ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| Pending | Compare the radius, category and quantity checks in modules/matching.ts and modules/reservations.ts. What happens exactly at the radius boundary?         | Add a pair of points inside and outside the limit and verify discovery and claim results.                     |
+| Pending | Inspect the conditional claim, transaction retry and partial index in reservations.ts and models.ts. Can release and rebooking leave two active attempts? | Extend tests/api.test.ts with competing releases and bookings. Count active rows and events.                  |
+| Pending | Trace the checklist, donor handover, deadline and repeated distribution transitions.                                                                      | Add tests for a deadline crossing between handover and pickup. Verify no extra verification or impact credit. |
+| Pending | Review every projection in modules/donations.ts and matching.ts for exact location, report and cross-team leakage.                                        | Check responses before assignment, after release and as an unrelated NGO.                                     |
+| Pending | Review the React Query cache and multi-browser test for missed updates.                                                                                   | Exercise offline recovery and stale reservations in independent browser contexts.                             |
+
+For each real review record its date, specific task and problem, actual prompt, Code0 assistance, files touched, recommendations accepted, changed or rejected and why, independent analysis, commands run, observed results and final outcome. Do not mark a row complete until evidence exists.
