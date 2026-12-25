@@ -2,6 +2,7 @@
 import react from "@vitejs/plugin-react";
 import tailwind from "@tailwindcss/vite";
 export default defineConfig({
+  base: "/",
   plugins: [react(), tailwind()],
   server: {
     host: "127.0.0.1",
@@ -13,6 +14,6 @@ export default defineConfig({
     },
     proxy: { "/api": "http://127.0.0.1:4100" },
   },
-  build: { outDir: "dist/client" },
+  build: { outDir: "dist/client", emptyOutDir: true },
   test: { include: ["tests/**/*.test.{ts,tsx}"], testTimeout: 20000 },
 });
